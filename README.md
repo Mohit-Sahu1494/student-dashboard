@@ -1,36 +1,131 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Next-Gen Learning Dashboard
 
-## Getting Started
+A modern student learning dashboard built with **Next.js**, **Tailwind CSS**, **Framer Motion**, and **Supabase**. The project focuses on providing a smooth and visually appealing learning experience through a responsive Bento Grid layout, animated interactions, and server-side data fetching.
 
-First, run the development server:
+## Features
+
+* Modern Bento Grid Dashboard
+* Dark Mode UI
+* Glassmorphism Design
+* Responsive Layout (Desktop, Tablet, Mobile)
+* Dynamic Course Data from Supabase
+* Animated Progress Bars
+* Weekly Activity Analytics
+* Learning Streak Tracking
+* Framer Motion Animations
+* TypeScript Support
+
+## Tech Stack
+
+* Next.js (App Router)
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* Supabase
+* Radix UI
+* Lucide React
+
+## Project Structure
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+src/
+├── app/
+├── components/
+│   ├── Sidebar.tsx
+│   ├── HeroCard.tsx
+│   ├── CourseTile.tsx
+│   └── ActivityTile.tsx
+├── lib/
+└── types/
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Database Schema
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### course
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Column     | Type      |
+| ---------- | --------- |
+| id         | uuid      |
+| title      | text      |
+| progress   | integer   |
+| icon_name  | text      |
+| created_at | timestamp |
 
-## Learn More
+## Environment Variables
 
-To learn more about Next.js, take a look at the following resources:
+Create a `.env.local` file:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```env
+NEXT_PUBLIC_SUPABASE_URL=
+NEXT_PUBLIC_SUPABASE_ANON_KEY=
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Installation
 
-## Deploy on Vercel
+```bash
+git clone <repository-url>
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+cd learning-dashboard
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+npm install
+
+npm run dev
+```
+
+## Architecture
+
+The application uses a hybrid approach:
+
+### Server Components
+
+* Fetching course data from Supabase
+* Initial page rendering
+* Improved performance and SEO
+
+### Client Components
+
+* Framer Motion animations
+* Interactive navigation
+* Progress animations
+* Hover effects
+
+## Responsive Design
+
+### Desktop
+
+* Full Sidebar
+* Multi-column Bento Grid
+
+### Tablet
+
+* Collapsible Sidebar
+* Two-column Grid
+
+### Mobile
+
+* Single-column Layout
+* Mobile Navigation
+
+## Challenges Faced
+
+* Creating a responsive Bento Grid layout
+* Implementing smooth Framer Motion animations
+* Maintaining zero layout shifts
+* Integrating Supabase with reusable components
+* Balancing server and client component responsibilities
+
+## Highlights
+
+* Dynamic Data Fetching
+* Smooth Animations
+* Premium SaaS-inspired UI
+* Reusable Components
+* Responsive Design
+
+## Deployment
+
+The project can be deployed easily using Vercel.
+
+## License
+
+This project was created as part of a Frontend Internship Assessment.
