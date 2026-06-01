@@ -22,22 +22,8 @@ A modern student learning dashboard built with **Next.js**, **Tailwind CSS**, **
 * Tailwind CSS
 * Framer Motion
 * Supabase
-* Radix UI
 * Lucide React
 
-## Project Structure
-
-```bash
-src/
-├── app/
-├── components/
-│   ├── Sidebar.tsx
-│   ├── HeroCard.tsx
-│   ├── CourseTile.tsx
-│   └── ActivityTile.tsx
-├── lib/
-└── types/
-```
 
 ## Database Schema
 
@@ -57,15 +43,15 @@ Create a `.env.local` file:
 
 ```env
 NEXT_PUBLIC_SUPABASE_URL=
-NEXT_PUBLIC_SUPABASE_ANON_KEY=
+NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY=
 ```
 
 ## Installation
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/Mohit-Sahu1494/student-dashboard.git
 
-cd learning-dashboard
+cd student-dashboard
 
 npm install
 
